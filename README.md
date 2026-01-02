@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Olá, eu sou o Cleber
 
-<!--
-**clebersx1/clebersx1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou **Full Stack em Dados (Analytics Engineer)**, atuando na construção de soluções de dados ponta a ponta — da **qualidade e integração das bases** até a **entrega de dashboards e indicadores em tempo real**.
 
-Here are some ideas to get you started:
+### 🚀 O que você vai encontrar aqui
+- Projetos de **centralização de informações**
+- Automação e integração de dados (SQL, CRM, arquivos)
+- Dashboards operacionais e estratégicos
+- Ferramentas para **Qualidade de Dados**
+- Scripts para relatórios e processos internos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 Tecnologias
+SQL • Power BI • Python • JavaScript • ETL • Data Quality • BI • CRM
+
+### 📌 Projetos em destaque
+- Plataforma de Inteligência Operacional
+- Projeto de Qualidade de Dados (SQL → NoSQL)
